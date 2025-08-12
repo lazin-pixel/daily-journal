@@ -1,0 +1,42 @@
+{
+  "name": "Daily Journal - Privacy First",
+  "short_name": "Daily Journal",
+  "description": "A privacy-focused daily journal that stores your thoughts securely on your device",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6366f1",
+  "orientation": "portrait-primary",
+  "categories": ["productivity", "lifestyle"],
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' fill='%236366f1' rx='20'/><text x='96' y='130' font-size='100' text-anchor='middle' fill='white'>📔</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' fill='%236366f1' rx='50'/><text x='256' y='350' font-size='280' text-anchor='middle' fill='white'>📔</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 390 844'><rect width='390' height='844' fill='%23f8fafc'/><rect x='20' y='60' width='350' height='40' fill='%236366f1' rx='8'/><text x='195' y='85' font-size='16' text-anchor='middle' fill='white'>Daily Journal</text><rect x='20' y='120' width='350' height='100' fill='white' stroke='%23e2e8f0' rx='8'/><text x='30' y='145' font-size='14' fill='%231e293b'>Write your thoughts...</text></svg>",
+      "sizes": "390x844",
+      "type": "image/svg+xml",
+      "form_factor": "narrow",
+      "label": "Daily Journal App"
+    }
+  ],
+  "features": [
+    "offline",
+    "local-storage",
+    "privacy-focused"
+  ]
+}
+
